@@ -5,7 +5,7 @@
 
 ## Introduction
 
-Welcome to JetVerse, an aviation education app with an immersive learning experience. These Terms of Service ("Terms") are an agreement between you and CyrexTech Ltd ("we," "us," or "our") and cover your use of the JetVerse mobile application and its related services (together, the "App").
+Welcome to JetVerse, an aviation education app with an immersive learning experience. These Terms of Service ("Terms") are an agreement between you and Futureverse Technologies Ltd ("we," "us," or "our") and cover your use of the JetVerse mobile application and its related services (together, the "App").
 
 By creating an account or using the App, you agree to these Terms and to our [Privacy Policy](https://github.com/KanyeDev/Jetverse-Privacy-Policy). If you do not agree, please do not use the App.
 
@@ -196,7 +196,7 @@ To the extent permitted by law, you agree to compensate us for reasonable losses
 ## 18. Governing Law and Disputes
 
 - Please contact us first. We will try to resolve any problem informally.
-- These Terms are governed by the laws of the country where CyrexTech Ltd is registered. Disputes that cannot be resolved informally will be decided by the courts of that country.
+- These Terms are governed by the laws of the country where Futureverse Technologies Ltd is registered. Disputes that cannot be resolved informally will be decided by the courts of that country.
 - If you are a consumer, you also keep the protection of the mandatory laws of the country where you live, including any right to bring a claim in your local courts.
 
 ---
